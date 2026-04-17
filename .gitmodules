@@ -1,0 +1,3 @@
+[submodule "video-lens"]
+	path = video-lens
+	url = https://github.com/kar2phi/video-lens.git
