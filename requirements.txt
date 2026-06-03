@@ -6,3 +6,7 @@ pyarrow~=14.0
 
 # for VSCode
 jupyter~=1.0
+
+# YouTube summarizer
+anthropic>=0.40.0
+youtube-transcript-api>=0.6.0
